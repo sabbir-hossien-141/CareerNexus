@@ -1,0 +1,6 @@
+{
+  "name": "CareerNexus",
+  "description": "Professional AI-Powered Career Development and Job Application Platform for Students, Companies, and Administrators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
